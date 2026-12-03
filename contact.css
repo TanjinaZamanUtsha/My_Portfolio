@@ -1,0 +1,528 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#08141d;
+    color:white;
+    overflow-x:hidden;
+}
+
+
+
+/*** NAVBAR ***/
+
+
+nav{
+    width:90%;
+    max-width:1200px;
+    margin:30px auto;
+}
+
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:35px;
+    list-style:none;
+}
+
+
+nav ul li{
+    width:110px;
+}
+
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+}
+
+
+
+.icon{
+
+    width:60px;
+    height:60px;
+
+    border-radius:50%;
+
+    background:#c7e1f3;
+    
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    box-shadow:0 0 15px #00e5ff;
+
+    transition:.3s;
+}
+
+
+
+.icon:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+
+.icon i{
+
+    font-size:27px;
+    color:#111;
+
+}
+
+
+
+nav span{
+
+    color:#00e5ff;
+    font-size:15px;
+    font-weight:600;
+
+}
+
+
+
+/***CONTACT SECTION ***/
+
+
+.contact-section{
+
+    width:90%;
+    max-width:1200px;
+
+    margin:100px auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:70px;
+
+    padding-bottom:60px;
+
+}
+
+
+
+
+/* LEFT SIDE */
+
+
+.contact-left{
+
+    width:45%;
+
+}
+
+
+
+.contact-left h1 span{
+
+    font-size:36px;
+    color: #00dfff;
+
+    margin-bottom:20px;
+
+    font-weight:700;
+
+}
+
+
+
+.contact-left>p{
+
+    color:#d0d0d0;
+
+    font-size:16px;
+
+    line-height:1.7;
+
+    margin-bottom:40px;
+
+}
+
+
+
+/*INFORMATION CARD */
+
+
+.info{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:22px;
+
+}
+
+
+
+.box{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+
+    background:#425555;
+
+    border:2px solid #00dfff;
+
+    border-radius:18px;
+
+    padding:18px 20px;
+
+
+    box-shadow:0 0 8px #00dfff;
+
+    transition:.3s;
+
+}
+
+
+
+.box:hover{
+
+    transform:translateX(8px);
+
+    box-shadow:0 0 18px #00e5ff;
+
+}
+
+
+
+/* ICON DESIGN */
+
+
+.box>i{
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:50%;
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+
+    background:#193636;
+
+    color:#73ffff;
+
+
+    font-size:22px;
+
+
+    box-shadow:0 0 10px #00dfff;
+
+}
+
+
+
+.box h3{
+
+    font-size:18px;
+
+    margin-bottom:5px;
+
+}
+
+
+
+.box p{
+
+    font-size:15px;
+
+    color:#e5eeee;
+
+}
+
+
+
+
+
+/* SOCIAL **/
+
+
+.social{
+
+    margin-top:35px;
+
+    display:flex;
+
+    gap:25px;
+
+}
+
+
+
+.social a{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:#193636;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#73ffff;
+
+    font-size:20px;
+
+
+    border:1px solid #00dfff;
+
+    box-shadow:0 0 10px #00dfff;
+
+
+    transition:.3s;
+
+}
+
+
+
+.social a:hover{
+
+    transform:translateY(-5px);
+
+    background:#00dfff;
+
+    color:#08141d;
+
+}
+
+
+
+
+
+/* RIGHT FORM */
+
+
+.contact-right{
+
+    width:50%;
+
+}
+
+
+
+form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:40px;
+
+}
+
+
+
+.input-row{
+
+    display:flex;
+
+    gap:25px;
+
+}
+
+
+
+input,
+textarea{
+
+
+    width:100%;
+
+
+    background:#1d292f;
+
+
+    border:2px solid #00dfff;
+
+
+    outline:none;
+
+
+    border-radius:15px;
+
+
+    padding:18px;
+
+
+    color:white;
+
+
+    font-size:15px;
+
+
+    box-shadow:0 0 8px #00dfff;
+
+
+}
+
+
+
+input::placeholder,
+textarea::placeholder{
+
+    color:#aabcbc;
+
+}
+
+
+
+input:focus,
+textarea:focus{
+
+    box-shadow:0 0 18px #00e5ff;
+
+}
+
+
+
+textarea{
+
+    height:220px;
+
+    resize:none;
+
+}
+
+
+
+
+/* BUTTON */
+
+
+button{
+
+
+    width:230px;
+
+
+    padding:15px;
+
+
+    border:none;
+
+
+    border-radius:30px;
+
+
+    background:#6dd7e8;
+
+
+    color:#08141d;
+
+
+    font-size:16px;
+
+
+    font-weight:700;
+
+
+    cursor:pointer;
+
+
+    box-shadow:0 0 5px #00dfff;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+button i{
+
+    margin-left:10px;
+
+}
+
+
+
+button:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 15px #00e5ff;
+
+}
+
+
+
+
+
+/* RESPONSIVE */
+
+
+@media(max-width:900px){
+
+
+.contact-section{
+
+    flex-direction:column;
+
+}
+
+
+
+.contact-left,
+.contact-right{
+
+    width:100%;
+
+}
+
+
+
+.input-row{
+
+    flex-direction:column;
+
+}
+
+
+
+nav ul{
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+}
+
+
+}

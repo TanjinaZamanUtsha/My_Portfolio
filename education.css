@@ -1,0 +1,235 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Roboto',sans-serif;
+    background:#08141d;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+
+/** NAVBAR ***/
+
+nav{
+    width:90%;
+    max-width:900px;
+    margin:30px auto;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:35px;
+    list-style:none;
+    
+}
+nav ul li{
+    width:110px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#fff;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+}
+
+.icon{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:#c7e1f3;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    box-shadow:0 0 15px #00e5ff;
+    transition:.4s;
+}
+
+.icon:hover{
+    transform:translateY(-5px);
+}
+
+.icon i{
+    font-size:28px;
+    color:#111;
+}
+
+nav span{
+    color:#00e5ff;
+    font-size:15px;
+    font-weight:600;
+}
+
+
+/**** EDUCATION ***/
+
+.education{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:30px 0 70px;
+}
+
+
+/* HEADING */
+
+.education-heading{
+    text-align:center;
+    margin-bottom:90px;
+}
+
+.back-text{
+    color:#8fa2a2;
+    opacity:.25;
+    font-size:48px;
+    font-weight:700;
+    letter-spacing:8px;
+}
+
+.main-title{
+    font-size:36px;
+    margin:10px 0;
+    font-weight:700;
+    color:#ffffff;
+}
+
+.main-title span{
+    color:#00e5ff;
+}
+
+.top-text{
+    margin-bottom:5px;
+}
+
+.bottom-text{
+    margin-top:5px;
+}
+
+
+/*** CONTAINER ***/
+
+.education-container{
+    display:grid;
+    grid-template-columns:repeat(2,300px);
+    justify-content:center;
+    gap:45px 55px;
+}
+
+
+/*** CARD ***/
+
+.education-card{
+    position:relative;
+    background:#425555;
+    border:2px solid #00dfff;
+    border-radius:18px;
+    min-height:190px;
+    padding:45px 18px 20px;
+    box-shadow:0 0 8px #00dfff;
+    transition:.3s;
+}
+
+.education-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 18px #00e5ff;
+}
+
+
+/* ICON */
+
+.edu-icon{
+    position:absolute;
+    top:-15px;
+    left:12px;
+
+    width:40px;
+    height:40px;
+
+    border-radius:50%;
+    background:#193636;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    box-shadow:0 0 8px #00dfff;
+}
+
+.edu-icon i{
+    color:#73ffff;
+    font-size:18px;
+}
+
+
+/* *YEAR **/
+
+.year{
+    width:118px;
+    height:28px;
+    line-height:28px;
+    margin:0 auto 18px;
+    text-align:center;
+    background:#cfe0dd;
+    color:#111;
+    border-radius:20px;
+    font-size:14px;
+    font-weight:700;
+}
+
+
+/* TEXT */
+
+.education-card h2{
+    font-size:18px;
+    line-height:1.3;
+    margin-bottom:15px;
+    font-weight:700;
+}
+
+.education-card p{
+    font-size:15px;
+    line-height:1.5;
+    margin-bottom:8px;
+}
+
+.education-card strong{
+    font-weight:700;
+}
+
+
+/**** RESPONSIVE ****/
+
+@media(max-width:768px){
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.education-container{
+    grid-template-columns:1fr;
+    justify-items:center;
+}
+
+.back-text{
+    font-size:34px;
+}
+
+.main-title{
+    font-size:28px;
+}
+
+.education-card{
+    width:320px;
+}
+
+}
